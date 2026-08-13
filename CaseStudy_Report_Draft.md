@@ -8,9 +8,9 @@
 
 **Course** : BTPR3203 Python for Data Science  
 **Assignment** : Case Study – Sustainable Manufacturing & Industrial Automation in Malaysia  
-**Student Name** : [Your Full Name]  
-**Student ID** : [Your Student ID]  
-**Submission Date** : [Insert Date]
+**Student Name** : Neil Navineiz 
+**Student ID** : B240007A  
+**Submission Date** : 14/8/26
 
 ---
 
